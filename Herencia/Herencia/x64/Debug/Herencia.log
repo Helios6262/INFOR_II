@@ -1,0 +1,6 @@
+﻿  Source.cpp
+C:\Users\hestevezoro\source\repos\Herencia\Herencia\Source.cpp(160,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+C:\Users\hestevezoro\source\repos\Herencia\Herencia\Source.cpp(161,10): warning C4101: 'listEolicas': unreferenced local variable
+C:\Users\hestevezoro\source\repos\Herencia\Herencia\Source.cpp(162,7): warning C4101: 'listGas': unreferenced local variable
+C:\Users\hestevezoro\source\repos\Herencia\Herencia\Source.cpp(163,11): warning C4101: 'list': unreferenced local variable
+  Herencia.vcxproj -> C:\Users\hestevezoro\source\repos\Herencia\x64\Debug\Herencia.exe
